@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound Corsair — a pirate sailing game</title>
+<link rel="stylesheet" href="src/hud.css">
+</head>
+<body>
+<canvas id="sea"></canvas>
+<div id="hud">
+  <div id="title-card">
+    <h1>TIDEBOUND CORSAIR</h1>
+    <p>Sail the charted sea. Trade cargo, hire crew, sink corsairs, bury the gold.</p>
+    <p class="keys">A/D helm &nbsp; W/S sails &nbsp; SPACE broadside &nbsp; E dock &nbsp; R restart</p>
+    <p class="keys" id="start-hint">Press ENTER to set sail</p>
+  </div>
+  <div id="panel-crew" class="panel">
+    <h2>CREW &amp; CARGO</h2>
+    <div class="row"><span>Crew</span><b id="ui-crew">8</b></div>
+    <div class="row"><span>Cargo</span><b id="ui-cargo">Rum ×4</b></div>
+    <div class="row"><span>Gold</span><b id="ui-gold">120</b></div>
+    <div class="row"><span>Hull</span><div class="bar"><i id="ui-hull"></i></div></div>
+    <div class="row"><span>Sails</span><div class="bar"><i id="ui-sails"></i></div></div>
+  </div>
+  <div id="panel-wind" class="panel">
+    <h2>WIND</h2>
+    <canvas id="windrose" width="92" height="92"></canvas>
+    <div class="row"><span>Point of sail</span><b id="ui-point">Beam reach</b></div>
+    <div class="row"><span>Speed</span><b id="ui-speed">0 kn</b></div>
+  </div>
+  <div id="panel-chart" class="panel">
+    <h2>CHARTED SEA</h2>
+    <canvas id="chart" width="196" height="196"></canvas>
+    <div class="row"><span id="ui-objective">Reach Port Sable</span></div>
+  </div>
+  <div id="banner"></div>
+  <div id="toast"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
